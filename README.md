@@ -23,6 +23,7 @@ I like questions that are uncomfortable in useful ways: a rising sales total wit
 | [Phasor](https://github.com/Hellhound-1337/Phasor) | How much structure can be extracted from overlapping sound on-device? |
 | Corn Intelligence | Does historical weather earn its place against a simple yield forecast? |
 | Texas Market Intelligence | What does the housing data reveal when you change geography or account for uncertainty? |
+| [Conversion Lab](https://github.com/Hellhound-1337/conversion-lab) | How do you compare multiple experiments without mistaking chance for a business win? |
 
 The [project catalogue](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0) describes the results, methods and limitations. The smaller labs explore experimental design, forecasting, workflow recovery, evidence review and financial data.
 
