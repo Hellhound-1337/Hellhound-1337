@@ -1,36 +1,28 @@
 # HellHound · Will Patel
 
 <p align="center">
-  <img src="./assets/profile.gif" alt="HellHound profile animation" width="220" height="171">
+  <img src="./assets/profile.gif" alt="Britney Spears performing on stage" width="220" height="171">
 </p>
 
-<p align="center"><em>Britney is the only thing here allowed to loop without a stopping condition.</em></p>
+<p align="center"><em>I studied marketing. A little Britney does wonders for brand recall.</em></p>
 
-Marketing by training. I write code when the spreadsheet stops cooperating.
+Marketing by training, curious by nature. I build software when the tools I have don't quite answer the question.
 
-I work through Atlantis Innovations on commercial strategy, business intelligence and applied AI. I studied marketing at UT Austin McCombs, and somewhere along the way I became more interested in building the instrument than reading the dashboard.
+My work through Atlantis Innovations brings commercial strategy, research and software together. I studied marketing at UT Austin McCombs. I've also spent time working on buildings and equipment — a useful education in the difference between a plan on paper and something that works in practice.
 
-I like questions that are uncomfortable in useful ways: a rising sales total with an inconvenient concentration of credits; a forecast that gets worse when you add more variables; three agreeing analyses with only one independent source of evidence.
+**[Selected work](https://opposite-pudding-f4d.notion.site/Will-Patel-Selected-Work-43d98b9d18098126b216d36ca3ed1770) · [Projects & life](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0)**
 
-**[Selected work](https://opposite-pudding-f4d.notion.site/Will-Patel-Selected-Work-43d98b9d18098126b216d36ca3ed1770) · [Project cases & research catalogue](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0) · [Phasor — source code](https://github.com/Hellhound-1337/Phasor)**
+## A few things to explore
 
-## Work worth exploring
-
-| Project | The question behind it |
+| Project | What it investigates |
 | --- | --- |
-| Commercial Intelligence | Can a reported revenue change be reconciled to the underlying billings and credits? |
-| Evidence Council | When do several agreeing analyses actually count as independent evidence? |
-| [Phasor](https://github.com/Hellhound-1337/Phasor) | How much structure can be extracted from overlapping sound on-device? |
-| Corn Intelligence | Does historical weather earn its place against a simple yield forecast? |
-| Texas Market Intelligence | What does the housing data reveal when you change geography or account for uncertainty? |
-| [Conversion Lab](https://github.com/Hellhound-1337/conversion-lab) | How do you compare multiple experiments without mistaking chance for a business win? |
+| [Phasor](https://github.com/Hellhound-1337/Phasor) | Acoustic signals, overlapping notes and on-device analysis |
+| [Conversion Lab](https://github.com/Hellhound-1337/conversion-lab) | Experiments, shared controls and the risk of false wins |
+| [Campaign Allocation Lab](https://github.com/Hellhound-1337/campaign-allocation-lab) | Budget choices under explicit commercial assumptions |
+| [AI Council Evaluation](https://github.com/Hellhound-1337/ai-council-evaluation) | Agreement, independent evidence and the option to abstain |
+| [RouteAge Memory Lab](https://github.com/Hellhound-1337/routeage-memory-lab) | Memory eviction strategies against a simple baseline |
+| [Rental Market Intelligence](https://github.com/Hellhound-1337/rental-market-intelligence) | Regional housing evidence and financing scenarios |
 
-The [project catalogue](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0) describes the results, methods and limitations. The smaller labs explore experimental design, forecasting, workflow recovery, evidence review and financial data.
+The [case studies](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0) also cover larger work in revenue reconciliation, decision review, crop forecasting and Texas housing research. They show the actual results and how the tools arrived at them.
 
-## How I approach a problem
-
-- Build an instrument someone else can inspect and run.
-- Compare the complicated result with the simple one.
-- Keep the source, the units and the inconvenient counterexample.
-
-A good result is one that survives the next question.
+I like a good counterexample. It usually tells me more about the system than a perfect demonstration does.
